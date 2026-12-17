@@ -2,6 +2,16 @@
   "latest": "1.1.0",
   "versions": [
     {
+      "version": "1.4.2",
+      "file": "ESP32CAM_TY_v1.4.2.bin",
+      "description": "Wi-Fi OTA 正式整合版，TY"
+    },
+    {
+      "version": "1.4.2",
+      "file": "ESP32CAM_Zero_v1.4.2.bin",
+      "description": "Wi-Fi OTA 正式整合版，Zero"
+    },
+    {
       "version": "1.1.0",
       "file": "ESP32CAM_v1.1.0.bin",
       "description": "Initial BLE OTA firmware"
