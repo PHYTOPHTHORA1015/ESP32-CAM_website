@@ -3,12 +3,12 @@
   "versions": [
     {
       "version": "261220",
-      "file": "ESP32CAM_KS_v1.4.3.ino.bin",
+      "file": "ESP32CAM_KS_v1.4.3.bin",
       "description": "高雄場無網路"
     },
     {
       "version": "261220",
-      "file": "ESP32CAM_TY_v1.4.3.ino.bin",
+      "file": "ESP32CAM_TY_v1.4.3.bin",
       "description": "桃園場無網路"
     }
   ]
