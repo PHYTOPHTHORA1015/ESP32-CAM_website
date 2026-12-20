@@ -11,5 +11,10 @@
       "file": "ESP32CAM_TY_v1.4.3.bin",
       "description": "桃園場無網路"
     }
+    {
+      "version": "261218",
+      "file": "ESP32CAM_TY_v1.4.1.bin",
+      "description": "桃園場無網路old"
+    }
   ]
 }
