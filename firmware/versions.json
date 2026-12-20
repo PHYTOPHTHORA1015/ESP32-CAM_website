@@ -2,13 +2,13 @@
   "latest": "1.1.0",
   "versions": [
     {
-      "version": "261218",
-      "file": "KS_WIFI_OTA.bin",
+      "version": "261220",
+      "file": "ESP32CAM_KS_v1.4.3.ino.bin",
       "description": "高雄場無網路"
     },
     {
-      "version": "261218",
-      "file": "TY_WIFI_OTA.bin",
+      "version": "261220",
+      "file": "ESP32CAM_TY_v1.4.3.ino.bin",
       "description": "桃園場無網路"
     }
   ]
